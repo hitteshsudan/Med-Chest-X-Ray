@@ -1,0 +1,14 @@
+__pycache__/
+*.pyc
+.env
+.venv/
+.DS_Store
+uploads/
+.hintrc*.h5 
+*.pth 
+*.pt 
+*.h5 
+*.pt 
+*.pth 
+dataset/ 
+__pycache__/ 
